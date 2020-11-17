@@ -3,6 +3,8 @@ robik79@gmail.com
 
 2020-11-17
 
+[Kod tutaj](https://github.com/rwlupus/master/blob/master/VBA/slownie.txt)
+
 ## Argumenty
 * Kwota - wymagany, liczba z przedziału -10^15 : 10^15
 * Grosze_Ułamkowo - opcjonalnie typu Boolean (Prawda, Fałsz, 0,1), domyślna wartość Fałsz oznacza zwrócenie groszy słownie, w przeciwnym przypadku format groszy to "00/100"
